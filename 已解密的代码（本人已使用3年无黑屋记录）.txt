@@ -1,0 +1,1460 @@
+---- ０为不开启功能、１左键、２右键、３滚轮按键、４侧后键、５侧前键、６７８９请根据个人鼠标而定
+----本宏每月1号更新一次，到时请联系客服或从我们网盘下载最新版 下次更新日期为24年5月15日
+
+offkey = 3 -------此功能为全部宏总开关，按一下可屏蔽全体宏，再按一下取消屏蔽
+kaiguan = true
+zuozheQQ = "海迅左狼电竞" --不要修改否则宏失效
+
+--------压枪功能区，0代表不设置，可设置成鼠标的3 4 5 6 7 8 9按键都可开启--------
+qbz = 0 ----QBZ压枪      --设置到想要的键位后
+m4 = 0  ----M4压枪       --键位就变成了压枪功能的开关
+ak = 0  ----AK压枪       --按一下开启左键压枪，再按一下关闭压枪
+
+---------alt+侧键 开启压枪功能区域，注意和上面单键位压枪版不要一起设置 是无效的--------
+alt_qbz = 8 ----QBZ压枪  --设置到想要的键位后
+alt_m4 = 6  ----M4压枪   --alt+设置的键位 就变成了压枪功能的开关
+alt_ak = 9  ----AK压枪   --按一下开启左键压枪，再按一下关闭压枪
+-----------------------------------------------------------------------------------
+--解释:该功能区的意义在于照顾侧键少的玩家。举个例子102鼠标只有两个侧键，不够用
+--将alt_m4 = 5 即设置为alt+侧键5开启m4的压枪功能,同时将炼狱无后座开火也绑定到侧键5
+--此时单按侧键5是炼狱无后座，按着ALT+侧键5就是开启QBZ压枪，一个按键两个功能。
+-----------------------------------------------------------------------------------
+
+
+
+------------这个区域只能4,5号侧键（可一直按，松手就停）---------
+lianyu = 5     --炼狱加特林-游戏帧率要够---------
+usp1 = 4       --常规USP手枪连发-支持调节射速----
+usp = 0        --压枪USP不会跳-第一发有压枪效果--
+guitiao = 0    --鬼跳 自动按蹲键版--------------
+liantiao = 0   --连跳 只连续按空格 不会自动按蹲--
+hk417 = 0      --hk417速点，按住这个键位就一个点-
+sandun = 0     --闪蹲 用于跳跳乐---------------
+liudan = 0     --爆裂者榴弹--------------------
+tangdao = 0    --唐刀速砍----------------------
+lianyusuci = 0 --炼狱速刺----------------------
+suibu = 0      --碎步 手动按A或者D使用，功能就是自动疯狂按W
+fadianbao = 0  --发电报一直吵队友
+FN = 7         --FN TPS喷子超级速喷
+
+
+------------这个区域功能可设置在任意侧键4 5 6 7 8 （按了就松，别一直按）
+erjitiao = 0   --跳箱子 二级跳 按一下执行一次--------
+liujitiao = 0  --六级跳----------------------------
+chaojitiao = 0 --超级跳(准星斜45度)-----------------
+xukong = 0     --虚空卡刀--------------------------
+leishen = 0    --雷神4连发(可以左键)---------------
+------雷神连点延迟调节区，默认可不改------
+m4_min = 85    --雷神(打不出第4发加这个毫秒)--------
+m4_max = 95    --雷神(打不出第4发加这个毫秒)--------
+------雷神连点延迟调节区，默认可不改------
+
+
+
+shunju        = 0     --瞬狙(可以右键2号键执行也可以其他侧键)--
+shunju_switch = false --架狙功能默认是false开启改成true，需要把功能设置到2号键 长按右键开镜，松手开枪--
+----------------------------------------------------------------------
+-----以下为瞬狙功能修改区域-----
+sleep_time    = 10 --瞬狙延迟开火毫秒，可以设大一点拿来打队伤--
+
+-----如果出现盲狙加下面这区域毫秒-----
+min           = 10 -----瞬狙右键持续最低毫秒--------
+max           = 25 -----瞬狙右键持续最高毫秒--------
+min1          = 10 -----瞬狙左键按下持续最低毫秒-----
+max1_1        = 25 -----瞬狙左键按下持续最高毫秒-----
+
+-----瞬狙功能切枪键位调节区-----
+-----默认31切枪，可改21切枪或Q1切枪-----
+qiehuan       = "3" ----可改为2或者Q， 2是手枪  Q是上一个武器----
+qiehuan1      = "1" ----这个数字不要改 代表的意思是切回主武器----
+
+-----切不回狙加大这里毫秒-----
+mintime_q     = 80  --切枪速度最小值--
+maxtime_q     = 120 --切枪速度最大值--
+----------------------------------------------------------------------
+
+
+
+----功能参数调节区，大多数情况下无需更改，改不明白可联系客服----
+----功能参数调节区，大多数情况下无需更改，改不明白可联系客服----
+----功能参数调节区，大多数情况下无需更改，改不明白可联系客服----
+
+------------以下区域参数仅更新时改动-------------
+V_down = 25 ----压枪下压速度----
+--以下区域根据自己游戏灵敏度调，调完之后一定要记得备份一下自己的压枪数值，以便后续脚本更新替换
+--举个例子：qbz压枪弹道高于水平线就加大qbz_power里面的数值，反之低于水平线就减少，其他枪械也是如此
+
+----QBZ压枪数据调节区----------------
+qbz_limite = 120                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ----qbz准星复位限制----
+qbz_guntime = 130                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ----QBZ速点时间延迟----
+qbz_power = { 6, 7, 6, 7, 6, 7, 7, 7, 6, 7, 6, 7, 6, 7, 8, 7, 7, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 } ----qbz压枪幅度数值----
+
+----M4压枪数据调节区-----------------
+m4_limite = 135                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ----M4准星复位限制----
+m4_guntime = 130                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ----M4速点判定时间----
+m4_power = { 7, 8, 8, 7, 8, 8, 7, 8, 7, 8, 7, 7, 8, 8, 9, 7, 8, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 } ----M4压枪幅度数值----
+
+----AK压枪数据调节区-----------------
+ak_limite = 220                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ----AK准星复位限制----
+ak_guntime = 80                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ----AK速点判定时间----
+ak_power = { 11, 11, 11, 12, 12, 13, 14, 15, 15, 15, 15, 15, 16, 16, 16, 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 } ----AK压枪幅度数值----
+
+
+
+----炼狱连点速度调节区，在最低和最高延迟随机--
+lianyumin = 100 ----炼狱最低毫秒----
+lianyumax = 150 ----炼狱最高毫秒----
+
+----USP连点速度调节区，在最低和最高延迟随机--
+uspmin = 25  ----USP左键按下的最低毫秒----
+uspmax = 55  ----USP左键按下的最高毫秒----
+uspmin1 = 25 ----USP左键弹起的最低毫秒----
+uspmax1 = 55 ----USP左键弹起的最高毫秒----
+
+----USP压枪版，连点速度调节区，在最低和最高延迟随机--
+usppower = 50  ----USP下压幅度----
+uspmin_1 = 25  ----USP左键按下的最低毫秒----
+uspmax_1 = 55  ----USP左键按下的最高毫秒----
+uspmin1_1 = 25 ----USP左键弹起的最低毫秒----
+uspmax1_1 = 55 ----USP左键弹起的最高毫秒----
+
+----鬼跳速度调节区，在最低和最高延迟随机----
+GMIN = 5   ----鬼跳空格按下的最低毫秒----
+GMAX = 25  ----鬼跳空格按下的最高毫秒----
+GMIN1 = 10 ----鬼跳空格弹起的最低毫秒----
+GMAX1 = 28 ----鬼跳空格弹起的最高毫秒----
+
+----连跳速度调节区，在最低和最高延迟随机----
+GMIN2 = 5    ----连跳空格按下的最低毫秒----
+GMAX2 = 25   ----连跳空格按下的最高毫秒----
+GMIN2_1 = 10 ----连跳空格弹起的最低毫秒----
+GMAX2_1 = 28 ----连跳空格弹起的最高毫秒----
+
+----HK417连点速度调节区，在最低和最高延迟随机----
+hk_min = 100 ----HK417左键按下的最低毫秒----
+hk_max = 130 ----HK417左键按下的最高毫秒----
+
+
+
+----左键版本功能区域   炼狱  USP 改建版
+----左键版本功能区域   炼狱  USP 改建版
+----左键版本功能区域   炼狱  USP 改建版
+----左键版本功能区域   炼狱  USP 改建版
+
+
+----加特林和USP想要左键执行的用下面
+----需要游戏设置内改开火键为L键才可以
+----并且使用此功能后其他左键开火的功能都无法使用
+
+lianyuzuojian = 0
+--左键改键版炼狱功能，可直接设置成鼠标1号键
+--需要游戏设置内改开火键为L键才可以 平时记得按总开关键 关闭后再点左键 不然会乱打字
+uspzuojian = 0
+--左键改键版USP功能，可直接设置成鼠标1号键
+--需要游戏设置内改开火键为L键才可以 平时记得按总开关键 关闭后再点左键 不然会乱打字
+
+
+---------左键版炼狱和USP速度的修改位置----------
+z_lianyumin = 100 ----炼狱左键按下最低毫秒----
+z_lianyumax = 150 ----炼狱左键按下最高毫秒----
+z_lianyumin1 = 10 ----炼狱左键弹起最低毫秒----
+z_lianyumax1 = 25 ----炼狱左键弹起最高毫秒----
+----------------------------------------------
+---------------------------------------------
+z_uspmin = 30  ----USP左键按下最低毫秒----
+z_uspmax = 60  ----USP左键按下最高毫秒----
+z_uspmin1 = 33 ----USP左键弹起最低毫秒----
+z_uspmax1 = 66 ----USP左键弹起最高毫秒----
+---------左键版炼狱和USP速度的修改位置----------
+
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+function OnEvent(event, arg)
+  
+
+
+        uy = usppower
+
+        EnablePrimaryMouseButtonEvents(true)
+
+        if (event == "MOUSE_BUTTON_PRESSED" and arg == offkey) then
+            kaiguan = not kaiguan
+
+            pressgunqbz = false
+
+            pressgunm4 = false
+
+            pressgunak = false
+
+            if (kaiguan) then
+                ClearLog()
+
+                OutputLogMessage(" on \n")
+            else
+                ClearLog()
+
+                OutputLogMessage(" off \n")
+            end
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and arg == alt_qbz and kaiguan and IsModifierPressed("lalt")) then
+            pressgunqbz = not pressgunqbz
+
+            pressgunm4 = false
+
+            pressgunak = false
+
+            if (pressgunqbz) then
+                ClearLog()
+
+                OutputLogMessage("QBZ on \n")
+
+                sleep_guntime = qbz_guntime
+
+                gun_power = qbz_power
+
+                gun_limite = qbz_limite
+            else
+                ClearLog()
+
+                OutputLogMessage("QBZ off \n")
+            end
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and arg == alt_m4 and kaiguan and IsModifierPressed("lalt")) then
+            pressgunm4 = not pressgunm4
+
+            pressgunqbz = false
+
+            pressgunak = false
+
+            if (pressgunm4) then
+                ClearLog()
+
+                OutputLogMessage("M4 on \n")
+
+                sleep_guntime = m4_guntime
+
+                gun_power = m4_power
+
+                gun_limite = m4_limite
+            else
+                ClearLog()
+
+                OutputLogMessage("M4 off \n")
+            end
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and arg == alt_ak and kaiguan and IsModifierPressed("lalt")) then
+            pressgunak = not pressgunak
+
+            pressgunqbz = false
+
+            pressgunm4 = false
+
+            if (pressgunak) then
+                ClearLog()
+
+                OutputLogMessage("AK on \n")
+
+                sleep_guntime = ak_guntime
+
+                gun_power = ak_power
+
+                gun_limite = ak_limite
+            else
+                ClearLog()
+
+                OutputLogMessage("AK off \n")
+            end
+        end
+
+
+
+
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and arg == qbz and kaiguan) then
+            pressgunqbz = not pressgunqbz
+
+            pressgunm4 = false
+
+            pressgunak = false
+
+            if (pressgunqbz) then
+                ClearLog()
+
+                OutputLogMessage("QBZ on \n")
+
+                sleep_guntime = qbz_guntime
+
+                gun_power = qbz_power
+
+                gun_limite = qbz_limite
+            else
+                ClearLog()
+
+                OutputLogMessage("QBZ off \n")
+            end
+        end
+
+
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and arg == m4 and kaiguan) then
+            pressgunm4 = not pressgunm4
+
+            pressgunqbz = false
+
+            pressgunak = false
+
+            if (pressgunm4) then
+                ClearLog()
+
+                OutputLogMessage("M4 on \n")
+
+                sleep_guntime = m4_guntime
+
+                gun_power = m4_power
+
+                gun_limite = m4_limite
+            else
+                ClearLog()
+
+                OutputLogMessage("M4 off \n")
+            end
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and arg == ak and kaiguan) then
+            pressgunak = not pressgunak
+
+            pressgunqbz = false
+
+            pressgunm4 = false
+
+            if (pressgunak) then
+                ClearLog()
+
+                OutputLogMessage("AK on \n")
+
+                sleep_guntime = ak_guntime
+
+                gun_power = ak_power
+
+                gun_limite = ak_limite
+            else
+                ClearLog()
+
+                OutputLogMessage("AK off \n")
+            end
+        end
+
+
+
+
+
+        if pressgunqbz or pressgunm4 or pressgunak then
+            i = 1
+
+            y = 1
+
+
+
+            if event == "MOUSE_BUTTON_PRESSED" and arg == 1 then
+                Sleep(sleep_guntime)
+
+                while (IsMouseButtonPressed(1)) do
+                    MoveMouseRelative(0, gun_power[i])
+
+                    i = i + 1
+
+                    y = y + i
+
+                    Sleep(V_down)
+                end
+            end
+
+
+
+            if not IsMouseButtonPressed(1) then
+                if y > gun_limite then
+                    y = gun_limite
+
+                    MoveMouseRelative(0, -y)
+                else
+                    MoveMouseRelative(0, -y)
+                end
+            end
+        end
+
+
+
+
+
+
+
+
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == lianyusuci and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("lianyusuci_ing\n")
+
+            repeat
+                PressMouseButton(3)
+
+
+
+                Sleep(math.random(162, 170))
+
+                ReleaseMouseButton(3)
+
+
+
+                Sleep(math.random(121, 130))
+
+                PressMouseButton(1)
+
+
+
+                Sleep(math.random(30, 50))
+
+                ReleaseMouseButton(1)
+
+
+
+                Sleep(math.random(20, 30))
+            until not IsMouseButtonPressed(lianyusuci)
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == hk417 and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("hk417_ing\n")
+
+            repeat
+                PressMouseButton(1)
+
+                Sleep(math.random(25, 50))
+
+                ReleaseMouseButton(1)
+
+                Sleep(math.random(100, 130))
+            until not IsMouseButtonPressed(hk417)
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == liujitiao) then
+            ClearLog()
+
+
+
+
+
+            OutputLogMessage("liujitiao_ing\n")
+
+            PressKey("s")
+
+            Sleep(1217)
+
+            PressKey("w")
+
+            Sleep(300)
+
+
+
+            PressKey("lctrl")
+
+            Sleep(30)
+
+            ReleaseKey("lctrl")
+
+
+
+            Sleep(10)
+
+            PressKey("lctrl")
+
+            Sleep(30)
+
+            ReleaseKey("lctrl")
+
+
+
+            Sleep(10)
+
+            PressKey("spacebar")
+
+            Sleep(math.random(105, 107))
+
+            PressKey("lctrl")
+
+            Sleep(85)
+
+            ReleaseKey("spacebar")
+
+            Sleep(135)
+
+            ReleaseKey("lctrl")
+
+            Sleep(1000)
+
+
+
+            PressKey("spacebar")
+
+            Sleep(math.random(105, 107))
+
+            PressKey("lctrl")
+
+            Sleep(85)
+
+            ReleaseKey("spacebar")
+
+            Sleep(135)
+
+            ReleaseKey("lctrl")
+
+            Sleep(1000)
+
+            PressKey("spacebar")
+
+            Sleep(math.random(105, 107))
+
+            PressKey("lctrl")
+
+            Sleep(85)
+
+            ReleaseKey("spacebar")
+
+            Sleep(135)
+
+            ReleaseKey("lctrl")
+
+            Sleep(1000)
+
+
+
+            ReleaseKey("w")
+
+            Sleep(500)
+
+            PressKey("spacebar")
+
+            Sleep(136)
+
+            ReleaseKey("spacebar")
+
+            Sleep(500)
+
+            PressKey("spacebar")
+
+            Sleep(135)
+
+            ReleaseKey("spacebar")
+
+            Sleep(106)
+
+            PressKey("lctrl")
+
+            Sleep(30)
+
+            ReleaseKey("lctrl")
+
+            Sleep(60)
+
+            PressKey("spacebar")
+
+            Sleep(107)
+
+            ReleaseKey("spacebar")
+
+            Sleep(math.random(105, 107))
+
+            ReleaseKey("s")
+        end
+
+
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == leishen) then
+            ClearLog()
+
+
+
+
+
+            OutputLogMessage("leishen_ing\n")
+
+
+
+
+
+            PressMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(25, 40))
+
+
+
+            ReleaseMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(70, 90))
+
+
+
+
+
+            PressMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(28, 45))
+
+
+
+
+
+            ReleaseMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(30, 70))
+
+
+
+
+
+            PressMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(24, 45))
+
+
+
+
+
+            ReleaseMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(m4_min, m4_max))
+
+
+
+
+
+            PressMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(45, 80))
+
+
+
+
+
+            ReleaseMouseButton(1)
+
+            Sleep(20)
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == usp and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("usp_ing\n")
+
+            repeat
+                PressMouseButton(1)
+
+                Sleep(math.random(uspmin_1, uspmax_1))
+
+                MoveMouseRelative(0, uy)
+
+                ReleaseMouseButton(1)
+
+                Sleep(math.random(uspmin1_1, uspmax1_1))
+
+                uy = 0
+            until not IsMouseButtonPressed(usp)
+        end
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == usp1) then
+            ClearLog()
+
+            OutputLogMessage("usp1_ing\n")
+
+            repeat
+                PressMouseButton(1)
+
+                Sleep(math.random(uspmin, uspmax))
+
+                ReleaseMouseButton(1)
+
+                Sleep(math.random(uspmin1, uspmax1))
+            until not IsMouseButtonPressed(usp1)
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == lianyu and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("lianyu_ing\n")
+
+
+
+
+
+            repeat
+                PressMouseButton(1)
+
+
+
+
+
+                Sleep(math.random(lianyumin, lianyumax))
+
+
+
+
+
+                ReleaseMouseButton(1)
+
+
+
+
+
+                Sleep(math.random(10, 25))
+            until not IsMouseButtonPressed(lianyu)
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == fadianbao) then
+            repeat
+                PressKey("x")
+
+                Sleep(math.random(10, 30))
+
+                ReleaseKey("x")
+
+                Sleep(math.random(10, 38))
+
+                PressKey("2")
+
+                Sleep(math.random(10, 35))
+
+                ReleaseKey("2")
+
+                Sleep(math.random(2000, 2050))
+            until not IsMouseButtonPressed(fadianbao)
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == chaojitiao) then
+            ClearLog()
+
+
+
+
+
+            OutputLogMessage("chaojitiao_ing\n")
+
+
+
+            PressKey("w")
+
+            Sleep(217)
+
+            PressKey("s")
+
+            Sleep(552)
+
+            PressKey("lctrl")
+
+            Sleep(94)
+
+            ReleaseKey("lctrl")
+
+            Sleep(123)
+
+            PressKey("lctrl")
+
+            Sleep(78)
+
+            ReleaseKey("lctrl")
+
+            Sleep(126)
+
+            PressKey("lctrl")
+
+            Sleep(77)
+
+            ReleaseKey("lctrl")
+
+            Sleep(124)
+
+            PressKey("lctrl")
+
+            Sleep(107)
+
+            ReleaseKey("lctrl")
+
+            Sleep(401)
+
+            PressKey("spacebar")
+
+            Sleep(140)
+
+            ReleaseKey("spacebar")
+
+            Sleep(92)
+
+            PressKey("lctrl")
+
+            Sleep(106)
+
+            ReleaseKey("lctrl")
+
+            Sleep(245)
+
+            ReleaseKey("s")
+
+            Sleep(31)
+
+            ReleaseKey("w")
+
+            Sleep(64)
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == erjitiao) then
+            ClearLog()
+
+
+
+
+
+            OutputLogMessage("erjitiao_ing\n")
+
+
+
+
+
+            PressKey("spacebar")
+
+            Sleep(130)
+
+            ReleaseKey("spacebar")
+
+            Sleep(math.random(498, 502))
+
+            PressKey("spacebar")
+
+            Sleep(87)
+
+            PressKey("lctrl")
+
+            Sleep(85)
+
+            ReleaseKey("spacebar")
+
+            Sleep(135)
+
+            ReleaseKey("lctrl")
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == guitiao and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("guitiao_ing\n")
+
+            PressKey("spacebar")
+
+            Sleep(math.random(GMIN, GMAX))
+
+            PressKey("lctrl")
+
+            Sleep(30)
+
+            ReleaseKey("spacebar")
+
+            Sleep(math.random(GMIN1, GMAX1))
+
+            repeat
+                PressKey("spacebar")
+
+                Sleep(math.random(GMIN, GMAX))
+
+                ReleaseKey("spacebar")
+
+                Sleep(math.random(GMIN1, GMAX1))
+            until not IsMouseButtonPressed(guitiao)
+
+            ReleaseKey("lctrl")
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == liantiao and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("liantiao_ing\n")
+
+            repeat
+                PressKey("spacebar")
+
+                Sleep(math.random(GMIN2, GMAX2))
+
+                ReleaseKey("spacebar")
+
+                Sleep(math.random(GMIN2_1, GMAX2_1))
+            until not IsMouseButtonPressed(liantiao)
+        end
+
+
+         
+
+
+        if shunju_switch then
+            if (event == "MOUSE_BUTTON_RELEASED" and kaiguan and arg == shunju and not IsModifierPressed("lalt")) then
+                ClearLog()
+
+                OutputLogMessage("  shunju_ing")
+
+                PressMouseButton(1)
+
+                Sleep(math.random(min1, max1_1))
+
+                ReleaseMouseButton(1)
+
+                Sleep(math.random(15, 30))
+
+                PressKey(qiehuan)
+
+                Sleep(math.random(25, 55))
+
+                ReleaseKey(qiehuan)
+
+                Sleep(math.random(mintime_q, maxtime_q))
+
+                PressKey(qiehuan1)
+
+                Sleep(math.random(40, 55))
+
+                ReleaseKey(qiehuan1)
+            end
+        elseif (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == shunju and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("  shunju_ing")
+
+            Sleep(sleep_time)
+
+            PressMouseButton(3)
+
+            Sleep(math.random(min, max))
+
+            PressMouseButton(1)
+
+            Sleep(math.random(min1, max1_1))
+
+            ReleaseMouseButton(3)
+
+            Sleep(math.random(15, 25))
+
+            ReleaseMouseButton(1)
+
+            Sleep(math.random(15, 30))
+
+            PressKey(qiehuan)
+
+            Sleep(math.random(25, 55))
+
+            ReleaseKey(qiehuan)
+
+            Sleep(math.random(mintime_q, maxtime_q))
+
+            PressKey(qiehuan1)
+
+            Sleep(math.random(40, 55))
+
+            ReleaseKey(qiehuan1)
+        end
+
+
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == suibu and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+
+
+
+
+            OutputLogMessage("suibu_ing\n")
+
+            repeat
+                PressKey("w")
+
+                Sleep(math.random(10, 50))
+
+                ReleaseKey("w")
+
+                Sleep(math.random(20, 65))
+            until not IsMouseButtonPressed(suibu)
+        end
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == FN) then
+            repeat
+                PressMouseButton(1)
+
+                Sleep(math.random(20, 24))
+
+                ReleaseMouseButton(1)
+
+                  Sleep(math.random(20, 24))
+
+                PressMouseButton(3)
+
+                  Sleep(math.random(20, 24))
+
+                ReleaseMouseButton(3)
+
+                 Sleep(math.random(20, 24))
+
+                PressKey("r")
+
+        Sleep(math.random(20, 24))
+
+                ReleaseKey("r")
+
+                Sleep(math.random(20, 24))
+                until not IsMouseButtonPressed(FN)
+        end
+
+        if (event == "MOUSE_BUTTON_PRESSED" and offkey and arg == liudan and not IsModifierPressed("lalt")) then
+            repeat
+                OutputLogMessage(" liudan_ing \n")
+
+
+
+
+
+                PressMouseButton(3)
+
+
+
+
+
+                Sleep(math.random(40, 45))
+
+
+
+
+
+                ReleaseMouseButton(3)
+
+
+
+
+
+                Sleep(math.random(15, 20))
+            until not IsMouseButtonPressed(liudan)
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and offkey and arg == tangdao and not IsModifierPressed("lalt")) then
+            repeat
+                PressMouseButton(1)
+
+
+
+
+
+                Sleep(math.random(50, 55))
+
+
+
+
+
+                ReleaseMouseButton(1)
+
+
+
+
+
+                Sleep(math.random(360, 380))
+            until not IsMouseButtonPressed(tangdao)
+        end
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == xukong and not IsModifierPressed("lalt")) then
+            PressMouseButton(3)
+
+
+
+
+
+            Sleep(math.random(300, 320))
+
+
+
+
+
+            ReleaseMouseButton(3)
+
+
+
+
+
+            Sleep(math.random(300, 350))
+
+
+
+
+
+            PressKey("f")
+
+
+
+
+
+            Sleep(math.random(10, 15))
+
+
+
+
+
+            ReleaseKey("f")
+
+
+
+
+
+            Sleep(math.random(10, 20))
+
+
+
+
+
+            PressKey("f")
+
+
+
+
+
+            Sleep(math.random(10, 20))
+
+
+
+
+
+            ReleaseKey("f")
+
+
+
+
+
+            Sleep(math.random(10, 30))
+
+
+
+
+
+            PressMouseButton(3)
+
+
+
+
+
+            Sleep(math.random(157, 165))
+
+
+
+
+
+            ReleaseMouseButton(3)
+
+
+
+
+
+            Sleep(math.random(38, 45))
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == erlianfa) then
+            ClearLog()
+
+
+
+
+
+            OutputLogMessage("erlianfa_ing\n")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            PressMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(35, 37))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            ReleaseMouseButton(1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            Sleep(math.random(68, 70))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            PressMouseButton(1)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            Sleep(math.random(43, 45))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            ReleaseMouseButton(1)
+
+
+
+
+
+            Sleep(math.random(31, 35))
+        end
+
+
+
+
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == sandun and not IsModifierPressed("lalt")) then
+            ClearLog()
+
+            OutputLogMessage("sandun_ing\n")
+
+
+
+
+
+            repeat
+                PressKey("lctrl")
+
+                Sleep(math.random(15, 17))
+
+                ReleaseKey("lctrl")
+
+                Sleep(math.random(15, 17))
+
+                PressKey("lctrl")
+
+                Sleep(math.random(15, 17))
+
+                ReleaseKey("lctrl")
+            until not IsMouseButtonPressed(sandun)
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == lianyuzuojian) then
+            repeat
+                PressKey("L")
+
+                Sleep(math.random(z_lianyumin, z_lianyumax))
+
+                ReleaseKey("L")
+
+                Sleep(math.random(z_lianyumin1, z_lianyumax1))
+            until not IsMouseButtonPressed(lianyuzuojian)
+        end
+
+
+
+        if (event == "MOUSE_BUTTON_PRESSED" and kaiguan and arg == uspzuojian) then
+            repeat
+                PressKey("L")
+
+                Sleep(math.random(z_uspmin, z_uspmax))
+
+                ReleaseKey("L")
+
+                Sleep(math.random(z_uspmin1, z_uspmax1))
+            until not IsMouseButtonPressed(uspzuojian)
+        end
+  
+end
